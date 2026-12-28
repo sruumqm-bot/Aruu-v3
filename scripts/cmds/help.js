@@ -33,7 +33,7 @@ module.exports = {
     name: "help",
     aliases: ["menu", "commands"],
     version: "12.0.0",
-    author: "Sumon",
+    author: "Fahad2.0",
     countDown: 3,
     role: 0,
     shortDescription: "Show all bot commands",
