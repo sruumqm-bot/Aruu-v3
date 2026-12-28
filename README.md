@@ -24,7 +24,7 @@
 
 ## ◈ About
 
-Assalamu Alaikum! **Shizu Bot** is a customizable Facebook Messenger bot built with **Node.js** and **JavaScript**.
+Assalamu Alaikum! **Aruu Bot** is a customizable Facebook Messenger bot bbilt with **Node.js** and **JavaScript**.
 
 The bot is designed for Messenger groups with entertainment, media downloading, AI, utility, group-management and custom commands.
 
