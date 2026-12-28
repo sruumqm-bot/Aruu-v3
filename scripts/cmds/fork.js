@@ -29,7 +29,7 @@ exports.onChat = async function({event: z, api: y}){
 
   if(fork){
     y.sendMessage(
-`亗 𝗔𝗴𝗲 𝗮𝗺𝗿 𝗕𝗼𝘀𝘀 𝗦𝘂𝗺𝗼𝗻 𝗸 𝗮𝗸𝘁𝗮 𝗯𝗼𝘂 𝗱𝗲 𝘁𝗮𝗿𝗽𝗼𝗿 🌚💙 亗`,
+`亗 𝗔𝗺𝗿 𝗝𝗮𝗺𝗮𝗶 𝗙𝗮𝗵𝗮𝗱 𝟮.𝟬 𝗥𝗲 𝗞𝗼 𝗔𝗺𝗮𝗿 𝗞𝗮𝗰𝗵𝗲 𝗞𝗶 𝗝𝘂𝘁𝗮 𝗗𝗶𝘆𝗲 𝗱𝗶𝗯𝗼🙄👋 亗`,
       t,
       z.messageID
     );
